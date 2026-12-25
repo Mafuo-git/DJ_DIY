@@ -22,7 +22,7 @@ An open source 2-deck DJ controller for [Mixxx](https://mixxx.org) that you prin
 | [docs](docs) | [Build guide](docs/build-guide.md), [user guide](docs/user-guide.md), [validation](docs/validation.md), [design notes](docs/design-notes.md), [MIDI protocol](docs/midi-protocol.md) |
 | [bom](bom) | Shopping list with links, prices and honest total |
 | [hardware/enclosure](hardware/enclosure) | STL files ready to print, STEP files, parametric CadQuery source |
-| [hardware/pcb](hardware/pcb) | Schematics, boards, Gerber files (KiCad format, opens in EasyEDA Pro) |
+| [hardware/pcb](hardware/pcb) | Schematics, boards, Gerber files (KiCad format, import into EasyEDA Pro not tested yet) |
 | [hardware/wiring](hardware/wiring) | Visual wiring diagrams |
 | [firmware](firmware) | Controller firmware, tests and ready-to-flash file |
 | [mixxx-mapping](mixxx-mapping) | Mixxx mapping and tests |
