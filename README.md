@@ -4,6 +4,12 @@ An open source 2-deck DJ controller for [Mixxx](https://mixxx.org) that you prin
 
 ![DJ_DIY](docs/images/table.png)
 
+*All pictures are 3D renders made from the real CAD and PCB files, no photo yet. Bought modules and cable runs are drawn as examples, and the labels are shown filled with white paint (optional).*
+
+| ![On a desk](docs/images/desk.png) | ![Jog wheel and keys](docs/images/closeup_deck.png) |
+|---|---|
+| ![Mixer](docs/images/closeup_mixer.png) | ![Rear connectors](docs/images/rear.png) |
+
 > **Status: design complete, first prototype not built yet.** Everything here was checked on a computer (see [validation](docs/validation.md)). Nothing has been tested on real hardware. Follow the order of the build guide: it tests the risky points first, for a few euros.
 
 ## What you get
@@ -39,4 +45,4 @@ The main board has an expansion header with 5 analog inputs, I2C, a serial port 
 
 ## License
 
-[CC BY-NC 4.0](LICENSE). The sound card runs the separate [DSPi firmware](https://github.com/WeebLabs/DSPi) (GPL-3.0), which is not included here.
+[CC BY-NC 4.0](LICENSE). The sound card runs the separate [DSPi firmware](https://github.com/WeebLabs/DSPi) (GPL-3.0), which is not included here. The renders use component models from the [KiCad library](https://gitlab.com/kicad/libraries/kicad-packages3D) (CC BY-SA 4.0 with exception for designs).

@@ -86,8 +86,8 @@ def rects(points, w, h, z0, z1):
     return cq.Workplane("XY", origin=(0, 0, z0)).pushPoints(points).rect(w, h).extrude(z1 - z0)
 
 
-def label(shape, text, x, y, size=4.2, depth=0.4, z=0.0):
-    t = cq.Workplane("XY", origin=(x, y, z - depth)).text(text, size, depth + 0.1, combine=False, kind="bold")
+def label(shape, text, x, y, size=4.2, depth=0.4, z=0.0, align="center"):
+    t = cq.Workplane("XY", origin=(x, y, z - depth)).text(text, size, depth + 0.1, combine=False, kind="bold", halign=align)
     return shape.cut(t)
 
 
@@ -178,7 +178,12 @@ def mixer_top():
     for x in STRIP_X:
         s = s.cut(cyls([(x, y) for y in STRIP_Y], POT_HOLE, -PANEL - 1, 1))
         for y, n in zip(STRIP_Y, STRIP_NAMES):
-            s = label(s, n, x, y - 12, 3.6)
+            if n == "FILTER":   # nothing in front of the last knob
+                s = label(s, n, x, y - 12, 3.6)
+            elif x < W / 2:     # beside the knob: below it, the next knob would hide the text
+                s = label(s, n, x + 10.5, y, 3.6, align="left")
+            else:
+                s = label(s, n, x - 10.5, y, 3.6, align="right")
         s = cut_fader(s, x, VOLUME_Y, FADER, True)
     s = cut_fader(s, *XFADER, FADER, False)
     for x, n in CENTER_KNOBS:
@@ -187,7 +192,7 @@ def mixer_top():
     # knock-outs for the AUX pots: 0.6 mm skin on the visible side, drill it out when needed
     s = s.cut(cyls([(x, AUX_Y) for x in AUX_X], POT_HOLE, -PANEL - 1, -0.6))
     s = label(s, "DJ_DIY", W / 2, 212, 11)
-    s = label(s, "BROWSE", encoder_point(MIX_KEYS)[0], encoder_point(MIX_KEYS)[1] + 16, 4)
+    s = label(s, "BROWSE", encoder_point(MIX_KEYS)[0] + 13, encoder_point(MIX_KEYS)[1], 3.6, align="left")
     # headphone jack, front wall. The wall is thinned to 2 mm for the short thread.
     front = lambda x, d, y0, y1: cq.Workplane("XZ", origin=(x, y1, -24)).circle(d / 2).extrude(y1 - y0)
     s = s.cut(front(22, 6.3, -1, 5)).cut(front(22, 15, 2, 5))

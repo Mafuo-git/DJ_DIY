@@ -112,6 +112,8 @@ Optional: glue 12 M8 nuts under the platter for more inertia.
 
 ![Inside the mixer](images/inside_mixer.png)
 
+*Mixer opened: the top shell is upside down on the left, the bottom plate is on the right. 3D render, cable colours and routes are examples: follow the [wiring diagrams](../hardware/wiring).*
+
 1. Main board on the mixer bottom plate: 4 M3 x 6 screws beside its corners, their heads hold it. Hub and headphone amplifier with cable ties.
 2. Pass the cables of the decks through the side windows, then join the modules with M3 x 12 bolts and nuts, 4 per side.
 3. Bottom plates: 6 countersunk M3 x 8 per module. Rubber feet in the round marks.
