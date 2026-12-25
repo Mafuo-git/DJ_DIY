@@ -1,0 +1,61 @@
+DJ_DIY
+Copyright (c) 2026 Matheo Merlin. Some rights reserved.
+
+This work - the source code (firmware, Mixxx mapping), the hardware design
+files (schematics, PCB, enclosure CAD, STL/STEP/3MF), the documentation,
+figures and other content of this repository - is licensed under the
+
+    Creative Commons Attribution-NonCommercial 4.0 International License
+    (CC BY-NC 4.0)
+
+Human-readable summary: https://creativecommons.org/licenses/by-nc/4.0/
+Full legal code (the binding text):
+    https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+-------------------------------------------------------------------------------
+IN SHORT (this summary does not replace the legal code)
+-------------------------------------------------------------------------------
+
+You MAY, for non-commercial purposes only:
+  * use, build and study this controller for personal, educational or
+    research use;
+  * copy and share it;
+  * modify it and build your own work on it.
+
+You MUST:
+  * give appropriate credit whenever you share, publish or present this work
+    or any work based on it (article, video, post, report, repository,
+    website, talk...). Use this attribution:
+
+        "Based on DJ_DIY by Matheo Merlin
+         (https://github.com/Mafuo-git/DJ_DIY), licensed under CC BY-NC 4.0."
+
+  * link to the licence and say whether you made changes;
+  * not suggest that Matheo Merlin endorses you or your use.
+
+You MAY NOT:
+  * use this work, or any part or adaptation of it, for commercial purposes:
+    no sale of the controller, kits, PCBs or enclosures, no paid product or
+    service, no integration in a commercial product, no use by or for a
+    company to earn money or gain a commercial advantage, no paid training
+    or consulting based on it, without prior written permission from
+    Matheo Merlin;
+  * remove or alter this copyright notice, the licence notice or the credits.
+
+Commercial licensing: any commercial use requires a separate written agreement.
+Contact Matheo Merlin through GitHub (https://github.com/Mafuo-git).
+
+-------------------------------------------------------------------------------
+Third-party components
+-------------------------------------------------------------------------------
+Third-party libraries, tools, files and assets used by this project keep their
+own licences and are not covered by this licence. In particular, Mixxx
+(https://mixxx.org) is licensed under GPL-2.0-or-later, and component
+footprints or 3D models taken from libraries (EasyEDA/LCSC, manufacturers)
+keep their original terms.
+
+-------------------------------------------------------------------------------
+No warranty
+-------------------------------------------------------------------------------
+The work is provided "as is", without warranty of any kind. Building and using
+electronic hardware is at your own risk.

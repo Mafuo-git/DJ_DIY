@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2120 1210" width="2120" height="1210" xmlns:c2pa="http://c2pa.org/manifest"><rect width="100%" height="100%" fill="#f7f6f2"/>
+<text x="1060.0" y="51.9" font-size="34" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">DJ_DIY controls</text>
+<rect x="40" y="90" width="677" height="1080" rx="16" fill="#24262b"/>
+<rect x="720" y="90" width="677" height="1080" rx="16" fill="#24262b"/>
+<rect x="1400" y="90" width="677" height="1080" rx="16" fill="#24262b"/>
+<circle cx="336" cy="434" r="256.0" fill="#3f434b" stroke="#000" stroke-width="2"/>
+<text x="336" y="417.7" font-size="22" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">JOG WHEEL A</text>
+<text x="336" y="441.7" font-size="22" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">top: scratch</text>
+<text x="336" y="465.7" font-size="22" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">rim: nudge</text>
+<rect x="104.0" y="746.0" width="80" height="80" rx="8" fill="#d9d9d9" stroke="#000" stroke-width="2"/>
+<text x="144" y="791.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">SHIFT</text>
+<rect x="200.0" y="746.0" width="80" height="80" rx="8" fill="#57e07a" stroke="#000" stroke-width="2"/>
+<text x="240" y="791.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">MODE</text>
+<rect x="296.0" y="746.0" width="80" height="80" rx="8" fill="#58dfe8" stroke="#000" stroke-width="2"/>
+<text x="336" y="791.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">SYNC</text>
+<rect x="104.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="144" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">1</text>
+<rect x="104.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="144" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">5</text>
+<rect x="200.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="240" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">2</text>
+<rect x="200.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="240" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">6</text>
+<rect x="296.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="336" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">3</text>
+<rect x="296.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="336" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">7</text>
+<rect x="392.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="432" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">4</text>
+<rect x="392.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="432" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">8</text>
+<rect x="124.0" y="1034.0" width="136" height="80" rx="8" fill="#ffa733" stroke="#000" stroke-width="2"/>
+<text x="192" y="1079.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">CUE</text>
+<rect x="316.0" y="1034.0" width="136" height="80" rx="8" fill="#46e36a" stroke="#000" stroke-width="2"/>
+<text x="384" y="1079.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">PLAY</text>
+<circle cx="432" cy="786.0" r="46.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<text x="432" y="790.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">LOOP</text>
+<rect x="642.0" y="638.0" width="12" height="424" rx="4" fill="#000" stroke="#000" stroke-width="2"/>
+<rect x="624.0" y="806.0" width="48" height="88" rx="8" fill="#7b8089" stroke="#000" stroke-width="2"/>
+<text x="648" y="626.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">TEMPO</text>
+<circle cx="648" cy="230" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M648,230 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="648" y="279.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FX AMOUNT</text>
+<circle cx="1696" cy="434" r="256.0" fill="#3f434b" stroke="#000" stroke-width="2"/>
+<text x="1696" y="417.7" font-size="22" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">JOG WHEEL B</text>
+<text x="1696" y="441.7" font-size="22" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">top: scratch</text>
+<text x="1696" y="465.7" font-size="22" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">rim: nudge</text>
+<rect x="1464.0" y="746.0" width="80" height="80" rx="8" fill="#d9d9d9" stroke="#000" stroke-width="2"/>
+<text x="1504" y="791.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">SHIFT</text>
+<rect x="1560.0" y="746.0" width="80" height="80" rx="8" fill="#57e07a" stroke="#000" stroke-width="2"/>
+<text x="1600" y="791.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">MODE</text>
+<rect x="1656.0" y="746.0" width="80" height="80" rx="8" fill="#58dfe8" stroke="#000" stroke-width="2"/>
+<text x="1696" y="791.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">SYNC</text>
+<rect x="1464.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1504" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">1</text>
+<rect x="1464.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1504" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">5</text>
+<rect x="1560.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1600" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">2</text>
+<rect x="1560.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1600" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">6</text>
+<rect x="1656.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1696" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">3</text>
+<rect x="1656.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1696" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">7</text>
+<rect x="1752.0" y="842.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1792" y="887.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">4</text>
+<rect x="1752.0" y="938.0" width="80" height="80" rx="8" fill="#e9e9e9" stroke="#000" stroke-width="2"/>
+<text x="1792" y="983.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">8</text>
+<rect x="1484.0" y="1034.0" width="136" height="80" rx="8" fill="#ffa733" stroke="#000" stroke-width="2"/>
+<text x="1552" y="1079.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">CUE</text>
+<rect x="1676.0" y="1034.0" width="136" height="80" rx="8" fill="#46e36a" stroke="#000" stroke-width="2"/>
+<text x="1744" y="1079.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">PLAY</text>
+<circle cx="1792" cy="786.0" r="46.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<text x="1792" y="790.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">LOOP</text>
+<rect x="2002.0" y="638.0" width="12" height="424" rx="4" fill="#000" stroke="#000" stroke-width="2"/>
+<rect x="1984.0" y="806.0" width="48" height="88" rx="8" fill="#7b8089" stroke="#000" stroke-width="2"/>
+<text x="2008" y="626.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">TEMPO</text>
+<circle cx="2008" cy="230" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M2008,230 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="2008" y="279.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FX AMOUNT</text>
+<circle cx="792" cy="170" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M792,170 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="792" y="219.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">GAIN</text>
+<circle cx="792" cy="266" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M792,266 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="792" y="315.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">HIGH</text>
+<circle cx="792" cy="362" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M792,362 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="792" y="411.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">MID</text>
+<circle cx="792" cy="458" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M792,458 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="792" y="507.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">LOW</text>
+<circle cx="792" cy="554" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M792,554 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="792" y="603.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FILTER</text>
+<rect x="786.0" y="686.0" width="12" height="264" rx="4" fill="#000" stroke="#000" stroke-width="2"/>
+<rect x="768.0" y="774.0" width="48" height="88" rx="8" fill="#7b8089" stroke="#000" stroke-width="2"/>
+<text x="792" y="674.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">VOLUME A</text>
+<circle cx="1328" cy="170" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M1328,170 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="1328" y="219.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">GAIN</text>
+<circle cx="1328" cy="266" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M1328,266 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="1328" y="315.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">HIGH</text>
+<circle cx="1328" cy="362" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M1328,362 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="1328" y="411.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">MID</text>
+<circle cx="1328" cy="458" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M1328,458 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="1328" y="507.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">LOW</text>
+<circle cx="1328" cy="554" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M1328,554 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="1328" y="603.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FILTER</text>
+<rect x="1322.0" y="686.0" width="12" height="264" rx="4" fill="#000" stroke="#000" stroke-width="2"/>
+<rect x="1304.0" y="774.0" width="48" height="88" rx="8" fill="#7b8089" stroke="#000" stroke-width="2"/>
+<text x="1328" y="674.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">VOLUME B</text>
+<circle cx="928" cy="230" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M928,230 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="928" y="279.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">MASTER</text>
+<circle cx="1060" cy="230" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M1060,230 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="1060" y="279.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">CUE MIX</text>
+<circle cx="1192" cy="230" r="32.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<path d="M1192,230 v-29.0" stroke="#fff" stroke-width="4"/>
+<text x="1192" y="279.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">PHONES</text>
+<rect x="876.0" y="594.0" width="80" height="80" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="2"/>
+<text x="916" y="630.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">LOAD</text>
+<text x="916" y="647.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">A</text>
+<rect x="972.0" y="594.0" width="80" height="80" rx="8" fill="#f4f4f4" stroke="#000" stroke-width="2"/>
+<text x="1012" y="630.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">LOAD</text>
+<text x="1012" y="647.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">B</text>
+<rect x="1068.0" y="594.0" width="80" height="80" rx="8" fill="#bdbdbd" stroke="#000" stroke-width="2"/>
+<text x="1108" y="639.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">LIB</text>
+<rect x="876.0" y="690.0" width="80" height="80" rx="8" fill="#ff8ccc" stroke="#000" stroke-width="2"/>
+<text x="916" y="726.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FX1</text>
+<text x="916" y="743.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">A</text>
+<rect x="876.0" y="786.0" width="80" height="80" rx="8" fill="#6b9bff" stroke="#000" stroke-width="2"/>
+<text x="916" y="831.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">S1</text>
+<rect x="972.0" y="690.0" width="80" height="80" rx="8" fill="#ff8ccc" stroke="#000" stroke-width="2"/>
+<text x="1012" y="726.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FX2</text>
+<text x="1012" y="743.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">A</text>
+<rect x="972.0" y="786.0" width="80" height="80" rx="8" fill="#6b9bff" stroke="#000" stroke-width="2"/>
+<text x="1012" y="831.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">S2</text>
+<rect x="1068.0" y="690.0" width="80" height="80" rx="8" fill="#ff8ccc" stroke="#000" stroke-width="2"/>
+<text x="1108" y="726.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FX1</text>
+<text x="1108" y="743.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">B</text>
+<rect x="1068.0" y="786.0" width="80" height="80" rx="8" fill="#6b9bff" stroke="#000" stroke-width="2"/>
+<text x="1108" y="831.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">S3</text>
+<rect x="1164.0" y="690.0" width="80" height="80" rx="8" fill="#ff8ccc" stroke="#000" stroke-width="2"/>
+<text x="1204" y="726.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">FX2</text>
+<text x="1204" y="743.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">B</text>
+<rect x="1164.0" y="786.0" width="80" height="80" rx="8" fill="#6b9bff" stroke="#000" stroke-width="2"/>
+<text x="1204" y="831.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">S4</text>
+<rect x="896.0" y="882.0" width="136" height="80" rx="8" fill="#ffa733" stroke="#000" stroke-width="2"/>
+<text x="964" y="918.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">PHONES</text>
+<text x="964" y="935.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">A</text>
+<rect x="1088.0" y="882.0" width="136" height="80" rx="8" fill="#ffa733" stroke="#000" stroke-width="2"/>
+<text x="1156" y="918.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">PHONES</text>
+<text x="1156" y="935.75" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">B</text>
+<circle cx="1204" cy="634.0" r="46.0" fill="#5d6169" stroke="#000" stroke-width="2"/>
+<text x="1204" y="638.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">BROWSE</text>
+<rect x="928.0" y="1052.0" width="264" height="12" rx="4" fill="#000" stroke="#000" stroke-width="2"/>
+<rect x="1016.0" y="1034.0" width="88" height="48" rx="8" fill="#7b8089" stroke="#000" stroke-width="2"/>
+<text x="1060" y="1106.9" font-size="14" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">CROSSFADER</text>
+<text x="808" y="1197.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">headphone socket (front)</text>
+<text x="928" y="81.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">USB-C (rear)</text>
+<text x="1200" y="81.25" font-size="15" fill="#111" text-anchor="middle" font-family="DejaVu Sans, Arial" font-weight="bold">master out (rear)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjNGVhNmFiMi05ZjU2LTQ3YWQtOWVlMS1mMjAzMjE2NDRkYTQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaG2nuhR9zg09pQxx2jTda9kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMDVlMGY1Zi0xMmFhLTRlYmYtOTQ2OC1mNTU2ZjRkYzIzYTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNooD4AbY5TfobjEwbG7HPK4QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggyXpgwL9B/vhsMdj9WfQCforkZcS7YvZYFMIWaxEjZtCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPJSaIrITGpjiJDa2UTg+3IAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBnBUjsstxV33fh4KBe/DIfLruTatC9JPDmcNPT2MYJIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUrGZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM0ZWE2YWIyLTlmNTYtNDdhZC05ZWUxLWYyMDMyMTY0NGRhNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ5NGQwZmY5LTllNGQtNGM5ZS1hOTQ4LWVhNDM2MTgzNmY4Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDJemDAv0H++Gwx2P1Z9AJ+iuRlxLti9lgUwhZrESNm0KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggr7ppoq+37PzGb4T4bsalhw3v5lhRPHpHKtN4CqtWQF+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggjRVMVDRO2Rq2X5G9E6V/DjzRHWusWJyJcVdDeaJqlNx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCUdeOM6L/oo/7XgUCr+y+cy4SEMVuPnEBqJsrYCQgFlHUnT2s1vnhLfqCrODeohPWlertpIqPXnszhHuTEBH4g=</c2pa:manifest></metadata></svg>

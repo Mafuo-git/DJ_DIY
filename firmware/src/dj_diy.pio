@@ -1,0 +1,27 @@
+; WS2812 / SK6812 output, 10 cycles per bit at 8 MHz (0.375 us / 0.75 us high time)
+.program ws2812
+.side_set 1
+.wrap_target
+bitloop:
+    out x, 1       side 0 [2]
+    jmp !x do_zero side 1 [2]
+    jmp bitloop    side 1 [2]
+do_zero:
+    nop            side 0 [2]
+.wrap
+
+; Capacitive touch: discharge the plate, release it, count until the 1 Mohm
+; pull-up brings the pin above the logic threshold. One count = 2 cycles.
+.program touch
+.wrap_target
+    set pindirs, 1 [31]    ; drive low
+    nop [31]
+    mov x, ~null
+    set pindirs, 0         ; release
+count:
+    jmp pin charged
+    jmp x-- count
+charged:
+    mov isr, ~x
+    push noblock
+.wrap

@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.13)
+set(PICO_BOARD pico CACHE STRING "pico or pico2")
+include($ENV{PICO_SDK_PATH}/external/pico_sdk_import.cmake)
+project(dj_diy C CXX ASM)
+set(CMAKE_C_STANDARD 11)
+pico_sdk_init()
+
+add_executable(dj_diy src/main.c src/logic.c src/usb_descriptors.c)
+target_include_directories(dj_diy PRIVATE src)
+pico_generate_pio_header(dj_diy ${CMAKE_CURRENT_LIST_DIR}/src/dj_diy.pio)
+target_compile_options(dj_diy PRIVATE -Wall -Wextra)
+target_link_libraries(dj_diy pico_stdlib pico_unique_id tinyusb_device tinyusb_board
+    hardware_adc hardware_dma hardware_i2c hardware_pio hardware_watchdog)
+pico_enable_stdio_uart(dj_diy 0)
+pico_enable_stdio_usb(dj_diy 0)
+pico_add_extra_outputs(dj_diy)

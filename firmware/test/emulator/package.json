@@ -1,0 +1,10 @@
+{
+  "name": "dj-diy-emulator-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bootrom": "curl -sLo bootrom.ts https://raw.githubusercontent.com/wokwi/rp2040js/main/demo/bootrom.ts",
+    "test": "node run.mjs ../../build/dj_diy.uf2 bootrom.ts"
+  },
+  "dependencies": { "rp2040js": "1.4.4" }
+}

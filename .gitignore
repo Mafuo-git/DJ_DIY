@@ -1,0 +1,54 @@
+# ---------- OS ----------
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---------- Editors ----------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ---------- Firmware (PlatformIO / Arduino / STM32) ----------
+.pio/
+build/
+*.o
+*.elf
+*.map
+*.bin
+*.hex
+*.uf2
+# except the ready-to-flash file
+!firmware/release/*.uf2
+node_modules/
+package-lock.json
+firmware/test/emulator/bootrom.ts
+
+# ---------- CAD (SolidWorks / Fusion 360) ----------
+# SolidWorks lock and temp files
+~$*
+*.swp
+# Fusion local cache / backups
+*.f3d.bak
+
+# ---------- 3D printing ----------
+# Sliced files are printer specific: share the 3MF/STL/STEP, not the G-code
+*.gcode
+*.bgcode
+*.gcode.3mf
+
+# ---------- PCB ----------
+# Only the final Gerber archives are kept
+gerbers/
+*.zip
+!hardware/pcb/fabrication/*.zip
+# Freerouting results are kept, they are needed to rebuild the boards
+!hardware/pcb/generator/build/
+hardware/pcb/generator/build/*
+!hardware/pcb/generator/build/*.ses
+# EasyEDA backups (adjust once we see what EasyEDA Pro creates)
+*.bak
+
+# ---------- Python helper scripts ----------
+__pycache__/
+.venv/

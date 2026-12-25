@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MixxxControllerPreset schemaVersion="1" mixxxVersion="2.5.0">
+    <info>
+        <name>DJ_DIY</name>
+        <author>DJ_DIY contributors</author>
+        <description>Open source 2-deck controller with 39 RGB keys, magnetic jog wheels and a built-in 4-channel sound card. Needs Mixxx 2.5 or newer.</description>
+    </info>
+    <settings>
+        <option variable="jogTouch" type="boolean" default="true" label="Touch-sensitive jog wheels">
+            <description>On: touching the platter holds the track (scratch). Off: the platter only nudges, hold SHIFT to scratch.</description>
+        </option>
+        <option variable="nudgeSpeed" type="real" min="0.2" max="4" step="0.1" precision="1" default="1.0" label="Nudge strength">
+            <description>Pitch bend strength when the platter is turned without being touched on top.</description>
+        </option>
+        <option variable="tempoInvert" type="boolean" default="false" label="Tempo fader: push away from you to speed up">
+            <description>Off, as on most DJ gear: pull the fader towards you to speed up.</description>
+        </option>
+        <option variable="encoderInvert" type="boolean" default="false" label="Reverse the encoders">
+            <description>Turn on if browsing goes up when you turn the encoder clockwise.</description>
+        </option>
+        <option variable="brightness" type="integer" min="5" max="127" step="1" default="64" label="LED brightness">
+            <description>5 to 127. The controller also limits the total LED current by itself.</description>
+        </option>
+        <option variable="loadProtection" type="boolean" default="true" label="Protect the playing deck">
+            <description>LOAD does nothing while the deck is playing, unless SHIFT is held.</description>
+        </option>
+    </settings>
+    <controller id="DJ_DIY">
+        <scriptfiles>
+            <file functionprefix="DJ_DIY" filename="DJ_DIY-scripts.js"/>
+        </scriptfiles>
+        <!-- All bindings are registered by the script with midi.makeInputHandler(). -->
+        <controls/>
+        <outputs/>
+    </controller>
+</MixxxControllerPreset>

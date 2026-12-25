@@ -1,0 +1,37 @@
+group,part,needed,order as,lots,EUR per lot,EUR,price type,often already owned,link,note
+Electronics,Raspberry Pi Pico (RP2040),1,1 board,1,4.43,4.43,read 2026-12-25,,https://fr.aliexpress.com/item/1005006839247100.html,"control, USB MIDI"
+Electronics,Raspberry Pi Pico 2 (RP2350),1,1 board,1,5.29,5.29,read 2026-12-25,,https://fr.aliexpress.com/item/1005012177080804.html,sound card. Must be an RP2350
+Electronics,"PCM5102A I2S DAC module (GY-PCM5102, 6-pin side header)",2,1 module,2,2.62,5.24,read 2026-12-25,,https://fr.aliexpress.com/item/1005010706776515.html,master and headphones
+Electronics,TPA6132A2 headphone amplifier module,1,1 module,1,3.59,3.59,read 2026-12-25,,https://fr.aliexpress.com/item/1005006311597693.html,
+Electronics,FE1.1s USB 2.0 hub module,1,1 module,1,2.16,2.16,read 2026-12-25,,https://fr.aliexpress.com/item/1005011685692963.html,one cable to the PC
+Electronics,AS5600 sensor board with 6 x 2.5 mm diametric magnet,2,1 set,2,1.76,3.52,read 2026-12-25,,https://fr.aliexpress.com/item/1005007002350783.html,jog wheels
+Electronics,SK6812MINI-E reverse-mount RGB LED,39,100 pcs,1,4.09,4.09,read 2026-12-25,,https://fr.aliexpress.com/item/1005007576573654.html,
+Electronics,74HC165D SO-16,6,10 pcs,1,2.14,2.14,read 2026-12-25,,https://fr.aliexpress.com/item/33001341239.html,
+Electronics,74HC4051D SO-16,3,10 pcs,1,1.70,1.70,read 2026-12-25,,https://fr.aliexpress.com/item/1005005900594578.html,
+Electronics,74AHCT125D SO-14,1,10 pcs,1,3.39,3.39,read 2026-12-25,,https://fr.aliexpress.com/item/1005010022053816.html,the T matters: 3.3 V to 5 V
+Electronics,BAT54S SOT-23,2,100 pcs,1,1.84,1.84,read 2026-12-25,,https://fr.aliexpress.com/item/1005004981707573.html,touch ESD clamp
+Electronics,"PTC fuse 1812, 0.5 A hold",1,20 pcs,1,2.46,2.46,read 2026-12-25,,https://fr.aliexpress.com/item/1005003196244161.html,
+Electronics,"SMBJ5.0A, 600 ohm 0805 ferrite, 2 x 47 uF 16 V radial (6.3 mm)",1,small lots,1,3.00,3.00,estimate,,,
+Electronics,"0805 resistor + capacitor kit (33R 100R 330R 2k2 4k7 10k 100k 1M, 10n 100n 10u)",1,1 kit,1,11.79,11.79,read 2026-12-25,yes,https://fr.aliexpress.com/item/1005003333136932.html,check that 10 uF is in the kit
+Electronics,"2.54 mm female headers: 4 x 1x20, 2 x 1x6; 1 x 2x7 pin header",1,1 lot,1,2.00,2.00,estimate,yes,,
+Electronics,"PCB, 2 designs x 5 pcs, 100 x 100 mm, 2 layers, 1.6 mm",1,1 order,1,13.00,13.00,estimate,,https://jlcpcb.com,3 key boards and 1 main board used. 4 USD + shipping + VAT
+Controls,"Outemu MX switch, 3-pin or 5-pin",39,50 pcs,1,11.39,11.39,read 2026-12-25,,https://fr.aliexpress.com/item/1005006396423418.html,"Red = quiet and light, Brown = small bump"
+Controls,"EC11 encoder with push, 20 mm D shaft",3,5 pcs,1,2.94,2.94,read 2026-12-25,,https://fr.aliexpress.com/item/1005008583446552.html,
+Controls,"RK11 10k linear pot, centre click, 23 mm D shaft, M9 thread",14,15 pcs,1,13.69,13.69,read 2026-12-25,,https://fr.aliexpress.com/item/1005009828823831.html,check that nuts are included
+Controls,"RK097G dual 10k pot, 15 mm shaft",1,5 pcs,1,1.13,1.13,read 2026-12-25,,https://fr.aliexpress.com/item/1005008338544173.html,headphone volume
+Controls,"100 mm slide pot 10k linear, 15 mm lever (SC1009N)",2,1 pc,2,3.49,6.98,read 2026-12-25,,https://fr.aliexpress.com/item/1005010542118774.html,tempo
+Controls,"60 mm slide pot 10k linear, 10 mm lever, 88 mm body",3,5 pcs,1,5.29,5.29,read 2026-12-25,,https://fr.aliexpress.com/item/1005006151894946.html,volumes and crossfader
+Mechanics,608-2RS bearing,4,10 pcs,1,5.19,5.19,read 2026-12-25,,https://fr.aliexpress.com/item/1005008537901204.html,
+Mechanics,"M8 x 40 A2 hex bolt, full thread (ISO 4017)",2,2 pcs,1,2.00,2.00,estimate,,,stainless A2: steel would disturb the magnet
+Mechanics,M8 A2 nyloc nut,2,1 lot,1,2.00,2.00,read 2026-12-25,,https://fr.aliexpress.com/item/32988995881.html,
+Mechanics,"M3 heat-set insert, 4.2 to 4.6 mm outside, 5 mm long",24,1 lot,1,3.99,3.99,read 2026-12-25,yes,https://fr.aliexpress.com/item/1005006838108683.html,
+Mechanics,M3 screws 6 / 8 / 10 / 12 mm and nuts,1,1 kit,1,8.01,8.01,read 2026-12-25,yes,https://fr.aliexpress.com/item/1005005685685750.html,
+Mechanics,Rubber feet 10 mm,12,1 lot,1,2.42,2.42,read 2026-12-25,,https://fr.aliexpress.com/item/1005009513504427.html,
+Mechanics,Copper or aluminium tape with conductive glue,1,1 roll,1,2.00,2.00,estimate,yes,,touch surface of the platters
+Mechanics,"PETG or PLA, about 1.5 kg + 60 g translucent",1,1.5 kg,1,24.00,24.00,estimate,yes,,16 EUR per kg assumed
+Cables,"2x5 IDC ribbon cable, 2.54 mm, 30 to 40 cm",3,1 pc,3,1.51,4.53,read 2026-12-25,,https://fr.aliexpress.com/item/1005002761667996.html,
+Cables,"2x5 box header, 2.54 mm",6,10 pcs,1,3.19,3.19,read 2026-12-25,,https://fr.aliexpress.com/item/1005005509699672.html,
+Cables,3.5 mm stereo panel jack,2,5 pcs,1,1.99,1.99,read 2026-12-25,,https://fr.aliexpress.com/item/1005012792705671.html,
+Cables,"USB-C panel socket, 4 wires, with 5.1k resistors",1,1 pc,1,1.25,1.25,read 2026-12-25,,https://fr.aliexpress.com/item/1005007574749029.html,without the resistors a C-to-C cable gives no power
+Cables,"USB pigtail: 1 x male plug for the Pico, 1 x for the Pico 2",2,1 pc,2,1.06,2.12,read 2026-12-25,,https://fr.aliexpress.com/item/1005013464939745.html,match the socket of your boards
+Cables,"28 AWG stranded wire, several colours",1,1 kit,1,6.99,6.99,read 2026-12-25,yes,https://fr.aliexpress.com/item/1005006350734418.html,
