@@ -10,6 +10,14 @@ An open source 2-deck DJ controller for [Mixxx](https://mixxx.org) that you prin
 |---|---|
 | ![Mixer](docs/images/closeup_mixer.png) | ![Rear connectors](docs/images/rear.png) |
 
+## See it in 3D
+
+[![3D viewer](docs/images/viewer.jpg)](https://mafuo-git.github.io/DJ_DIY/viewer/)
+
+**[Open the 3D viewer](https://mafuo-git.github.io/DJ_DIY/viewer/)**, in English or French, nothing to install. Turn the controller around, cut it open, take it apart, follow the assembly step by step and see how each part works.
+
+Offline: download the repository and open `docs/viewer/index.html` in a browser.
+
 > **Status: design complete, first prototype not built yet.** Everything here was checked on a computer (see [validation](docs/validation.md)). Nothing has been tested on real hardware. Follow the order of the build guide: it tests the risky points first, for a few euros.
 
 ## What you get
@@ -25,7 +33,7 @@ An open source 2-deck DJ controller for [Mixxx](https://mixxx.org) that you prin
 
 | Folder | Content |
 |---|---|
-| [docs](docs) | [Build guide](docs/build-guide.md), [user guide](docs/user-guide.md), [validation](docs/validation.md), [design notes](docs/design-notes.md), [MIDI protocol](docs/midi-protocol.md) |
+| [docs](docs) | [Build guide](docs/build-guide.md), [user guide](docs/user-guide.md), [validation](docs/validation.md), [design notes](docs/design-notes.md), [MIDI protocol](docs/midi-protocol.md), [3D viewer](https://mafuo-git.github.io/DJ_DIY/viewer/) |
 | [bom](bom) | Shopping list with links, prices and honest total |
 | [hardware/enclosure](hardware/enclosure) | STL files ready to print, STEP files, parametric CadQuery source |
 | [hardware/pcb](hardware/pcb) | Schematics, boards, Gerber files (KiCad format, import into EasyEDA Pro not tested yet) |
@@ -45,4 +53,4 @@ The main board has an expansion header with 5 analog inputs, I2C, a serial port 
 
 ## License
 
-[CC BY-NC 4.0](LICENSE). The sound card runs the separate [DSPi firmware](https://github.com/WeebLabs/DSPi) (GPL-3.0), which is not included here. The renders use component models from the [KiCad library](https://gitlab.com/kicad/libraries/kicad-packages3D) (CC BY-SA 4.0 with exception for designs).
+[CC BY-NC 4.0](LICENSE). The sound card runs the separate [DSPi firmware](https://github.com/WeebLabs/DSPi) (GPL-3.0), which is not included here. The renders use component models from the [KiCad library](https://gitlab.com/kicad/libraries/kicad-packages3D) (CC BY-SA 4.0 with exception for designs), and so does the 3D viewer, which includes [three.js](https://threejs.org) (MIT).

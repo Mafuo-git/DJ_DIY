@@ -7,6 +7,7 @@ Allow one or two weekends plus printing time. You need: soldering iron, 0.5 mm s
 - Unplug USB before touching a wire.
 - Never plug headphones in, or put them on your ears, before the sound test of step 6.
 - Do the steps in order. Each one ends with a check. Do not go on if it fails.
+- To see how the parts fit, open the *Assembly* tab of the [3D viewer](https://mafuo-git.github.io/DJ_DIY/viewer/).
 
 ![Exploded deck](images/exploded_deck.png)
 
