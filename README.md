@@ -2,6 +2,8 @@
 
 An open source 2-deck DJ controller for [Mixxx](https://mixxx.org) that you print, solder and repair yourself. One USB-C cable carries the controls, the main sound output and the headphone output.
 
+### [Explore it in 3D in your browser](https://mafuo-git.github.io/DJ_DIY/viewer/)
+
 ![DJ_DIY](docs/images/table.png)
 
 *All pictures are 3D renders made from the real CAD and PCB files, no photo yet. Bought modules and cable runs are drawn as examples, and the labels are shown filled with white paint (optional).*
